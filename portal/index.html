@@ -3,67 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portal Landing Page</title>
-  <script>
-    if (sessionStorage.getItem("portal_auth") !== "1" && localStorage.getItem("portal_auth") !== "1") {
-      window.location.href = "/";
-    }
-  </script>
+  <title>Shanti Travels — Find Your Dream Trip</title>
   <style>
     :root {
-      --bg: #0f172a; --card: #1e293b; --text: #f8fafc;
-      --muted: #94a3b8; --accent: #38bdf8; --border: #334155;
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --amber: #f59e0b;
+      --navy: #0b192c;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --line: #e2e8f0;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: var(--bg); color: var(--text);
-      min-height: 100vh; display: grid; place-items: center; padding: 24px;
+    body { font-family: system-ui, -apple-system, sans-serif; color: var(--ink); background: var(--bg); }
+    a { color: inherit; text-decoration: none; }
+
+    /* Hero + Navbar */
+    .hero {
+      position: relative;
+      min-height: 540px;
+      color: #fff;
+      background:
+        linear-gradient(180deg, rgba(7, 26, 46, 0.72) 0%, rgba(7, 26, 46, 0.35) 55%, rgba(7, 26, 46, 0.7) 100%),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+      padding-bottom: 110px;
     }
-    .container { width: 100%; max-width: 780px; }
-    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
-    h1 { font-size: 2rem; }
-    .logout {
-      background: transparent; color: var(--muted); border: 1px solid var(--border);
-      padding: 8px 14px; border-radius: 10px; cursor: pointer;
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding: 18px 0;
     }
-    .logout:hover { color: var(--text); border-color: var(--accent); }
-    p { color: var(--muted); margin-bottom: 28px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-    .card {
-      display: block; text-decoration: none; color: inherit;
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: 14px; padding: 20px; transition: transform .15s, border-color .15s;
+    .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: .3px; }
+    .nav-links { display: flex; gap: 20px; font-size: .92rem; opacity: .95; flex-wrap: wrap; }
+    .nav-actions { display: flex; gap: 10px; align-items: center; }
+    .pill-btn {
+      border: 1px solid rgba(255,255,255,.45);
+      background: rgba(15, 118, 110, .55);
+      color: #fff; padding: 8px 14px; border-radius: 999px; font-size: .85rem; cursor: pointer;
     }
-    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
-    .card h2 { font-size: 1.15rem; margin-bottom: 6px; }
-    .card span { font-size: .9rem; color: var(--accent); }
-  </style>
-</head>
-<body>
-  <main class="container">
-    <div class="top">
-      <h1>Tri Wibowo</h1>
-      <button class="logout" id="logoutBtn" type="button">Logout</button>
-    </div>
-    <p>Kumpulan halaman dan landing page resmi di triwibowo91.my.id</p>
-    <div class="grid">
-      <a class="card" href="/vsnacademy/">
-        <h2>VSN Academy</h2>
-        <span>/vsnacademy/ →</span>
-      </a>
-      <a class="card" href="/promo/">
-        <h2>Promo &amp; Campaign</h2>
-        <span>/promo/ →</span>
-      </a>
-    </div>
-  </main>
-  <script>
-    document.getElementById("logoutBtn").addEventListener("click", () => {
-      sessionStorage.removeItem("portal_auth");
-      localStorage.removeItem("portal_auth");
-      window.location.href = "/";
-    });
-  </script>
-</body>
-</html>
+    .hero-body { padding-top: 64px; max-width: 640px; }
+    .badge {
+      display: inline-block; background: rgba(15,118,110,.85);
+      padding: 6px 12px; border-radius: 999px; font-size: .75rem; font-weight: 700; letter-spacing: .6px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(2.1rem, 4.5vw, 3.4rem); line-height: 1.08; font-weight: 800; }
+    h1 span { color: #fbbf24; font-style: italic; }
+    .hero-body p { margin: 14px 0 24px; color: rgba(255,255,255,.9); line-height: 1.6; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--teal); color: #fff; border: none; padding: 12px 20px;
+      border-radius: 999px; font-weight: 700; cursor: pointer;
+    }
+    .btn-ghost {
+      background: rgba(255,255,255,.16); color: #fff; border: 1px solid rgba(255,255,255,.45);
+      padding: 12px 20px; border-radius: 999px; font-weight: 600; cursor: pointer;
+    }
+
+    /* Search Widget */
+    .search-box {
+      margin: -72px auto 48px; position: relative; z-index: 5;
+      background: #fff; border-radius: 20px; box-shadow: 0 20px 45px rgba(15,23,42,.12);
+      overflow: hidden; border: 1px solid var(--line);
+    }
+    .tabs { display: flex; border-bottom: 1px solid var(--line); padding: 0 16px; gap: 8px; flex-wrap: wrap; }
+    .tab {
+      border: none; background: none; padding: 14px 16px; font-weight: 600; color: var(--muted);
+      cursor: pointer; border-bottom: 3px solid transparent;
+    }
+    .tab.active { color: var(--teal); border-bottom-color: var(--teal); }
