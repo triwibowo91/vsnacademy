@@ -242,4 +242,1010 @@
 
     .search-field {
       display: flex;
-      align-
+      align-items: center;
+      gap: 10px;
+      padding: 6px 16px;
+      border-right: 1px solid var(--border);
+    }
+
+    .search-field:nth-of-type(4) {
+      border-right: none;
+    }
+
+    .search-field svg {
+      color: var(--blue-600);
+      flex-shrink: 0;
+    }
+
+    .search-field label {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .search-field input {
+      width: 100%;
+      border: none;
+      outline: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+      background: transparent;
+    }
+
+    .search-btn {
+      margin-left: 12px;
+      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(21, 101, 242, 0.32);
+      white-space: nowrap;
+    }
+
+    .search-btn:hover {
+      filter: brightness(1.05);
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      margin-top: 22px;
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-right: 12px;
+      border-right: 1px solid var(--border);
+    }
+
+    .trust-item:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .trust-item h3 {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .trust-item p {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    section {
+      padding: 46px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .view-all {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--blue-700);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    /* Packages Grid */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .package-card {
+      position: relative;
+      background: var(--surface);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease;
+    }
+
+    .package-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .package-img-wrap {
+      position: relative;
+      height: 156px;
+      overflow: hidden;
+    }
+
+    .package-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .package-img-wrap::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 34px;
+      height: 34px;
+      background: linear-gradient(225deg, #f5f8fc 46%, rgba(255,255,255,0) 48%);
+    }
+
+    .package-body {
+      padding: 14px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .package-body h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .package-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin: 6px 0 10px;
+    }
+
+    .package-desc {
+      font-size: 0.78rem;
+      color: var(--muted);
+      flex: 1;
+      margin-bottom: 14px;
+    }
+
+    .package-footer {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .price-label {
+      font-size: 0.68rem;
+      color: var(--muted);
+      display: block;
+    }
+
+    .price-val {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--blue-700);
+    }
+
+    .price-val small {
+      font-size: 0.68rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .arrow-btn {
+      width: 44px;
+      height: 36px;
+      border: none;
+      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+      color: #fff;
+      border-top-left-radius: 16px;
+      border-bottom-right-radius: 12px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      margin-right: -16px;
+      margin-bottom: -16px;
+    }
+
+    /* How It Works */
+    .how-sheet {
+      padding: 32px 28px;
+    }
+
+    .how-heading {
+      text-align: center;
+      font-size: 1.28rem;
+      font-weight: 800;
+      margin-bottom: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .how-heading::before,
+    .how-heading::after {
+      content: "";
+      width: 80px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #cbd5e1);
+    }
+
+    .how-heading::after {
+      background: linear-gradient(270deg, transparent, #cbd5e1);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      position: relative;
+    }
+
+    .step-item {
+      text-align: center;
+      position: relative;
+      padding: 0 8px;
+    }
+
+    .step-icon {
+      height: 68px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 12px;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .step-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--blue-700);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: inline-grid;
+      place-items: center;
+    }
+
+    .step-item p {
+      font-size: 0.76rem;
+      color: var(--muted);
+      max-width: 190px;
+      margin: 0 auto;
+    }
+
+    /* Pricing */
+    .pricing-note {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      align-items: center;
+    }
+
+    .price-card {
+      position: relative;
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 28px 26px 26px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      border: 1px solid #e8eef7;
+    }
+
+    .price-card.featured {
+      transform: scale(1.03);
+      border: 2px solid var(--blue-500);
+      box-shadow: 0 20px 44px rgba(21, 101, 242, 0.16);
+      padding-top: 38px;
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--blue-700);
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 5px 18px;
+      border-bottom-left-radius: 8px;
+      border-bottom-right-radius: 8px;
+    }
+
+    .plan-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+
+    .plan-price {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--blue-700);
+      margin: 6px 0 18px;
+    }
+
+    .plan-features {
+      list-style: none;
+      text-align: left;
+      max-width: 210px;
+      margin: 0 auto 24px;
+      display: grid;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: var(--ink);
+    }
+
+    .plan-features li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .plan-features li::before {
+      content: "✓";
+      color: var(--blue-600);
+      font-weight: 800;
+    }
+
+    .plan-btn {
+      width: 100%;
+      max-width: 210px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .plan-btn.outline {
+      background: #fff;
+      color: var(--blue-700);
+      border: 1.5px solid #93c5fd;
+    }
+
+    .plan-btn.solid {
+      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+      color: #fff;
+      border: none;
+      box-shadow: 0 8px 18px rgba(21, 101, 242, 0.28);
+    }
+
+    /* Newsletter Footer */
+    .newsletter {
+      background: linear-gradient(180deg, #eef4fc 0%, #e4eefb 100%);
+      border-top: 1px solid #dbe6f5;
+      padding: 36px 0;
+      margin-top: 16px;
+    }
+
+    .newsletter-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .newsletter h2 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .newsletter p {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 10px;
+      flex: 1;
+      max-width: 450px;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .newsletter-form button {
+      padding: 12px 22px;
+      border-radius: 8px;
+      border: none;
+      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: var(--blue-900);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 12px 26px rgba(11, 79, 214, 0.35);
+      opacity: 0;
+      transform: translateY(14px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 99;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .packages-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .trust-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .trust-item:nth-child(2) {
+        border-right: none;
+      }
+      .search-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .search-field {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 10px;
+      }
+      .search-btn {
+        grid-column: 1 / -1;
+        justify-content: center;
+        margin-left: 0;
+      }
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+      .price-card.featured {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 20px;
+        right: 20px;
+        background: var(--blue-900);
+        flex-direction: column;
+        padding: 18px;
+        border-radius: 12px;
+        gap: 14px;
+        z-index: 50;
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+      }
+      .hero-content {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 24px;
+      }
+      .hero-copy p {
+        margin: 12px auto 0;
+      }
+      .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 520px) {
+      .packages-grid,
+      .trust-strip,
+      .steps-grid,
+      .search-form {
+        grid-template-columns: 1fr;
+      }
+      .trust-item {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 12px;
+      }
+      .trust-item:last-child {
+        border-bottom: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO & NAVBAR -->
+  <div class="hero-wrap" id="home">
+    <div class="container">
+      <header class="navbar">
+        <a href="#home" class="brand">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M4 18L36 6L26 34L19 23L4 18Z" fill="#FFFFFF"/>
+            <path d="M36 6L19 23L22 31L36 6Z" fill="#B8D6FF"/>
+          </svg>
+          <div class="brand-text">
+            <strong>TRAVEL</strong>
+            <span>AROUND THE WORLD</span>
+          </div>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#home" class="active">Home</a>
+          <a href="#packages">Packages</a>
+          <a href="#how-it-works">Destinations</a>
+          <a href="#pricing">About Us</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-btn" type="button" aria-label="User Account" onclick="notify('Account profile opened')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="8" r="4"/>
+              <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/>
+            </svg>
+          </button>
+          <button class="menu-toggle" type="button" aria-label="Toggle Menu" onclick="toggleMenu()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <h1>Travel Around<br />the World</h1>
+          <p>Explore breathtaking destinations and create unforgettable memories.</p>
+        </div>
+
+        <svg class="hero-plane" viewBox="0 0 360 210" fill="none" aria-hidden="true">
+          <path d="M12 198L165 104" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="6 7" opacity="0.85"/>
+          <path d="M138 66L344 12L252 152L204 106L138 66Z" fill="#F8FBFF"/>
+          <path d="M344 12L204 106L252 152L344 12Z" fill="#CBDDFB"/>
+          <path d="M344 12L138 66L204 106L344 12Z" fill="#E6F0FF"/>
+        </svg>
+      </div>
+
+      <!-- SEARCH BAR -->
+      <div class="paper-sheet folded-corners search-sheet">
+        <form class="search-form" onsubmit="handleSearch(event)">
+          <div class="search-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 21s-6-5.35-6-10a6 6 0 1 1 12 0c0 4.65-6 10-6 10z"/>
+              <circle cx="12" cy="11" r="2"/>
+            </svg>
+            <div>
+              <label for="from">From</label>
+              <input id="from" type="text" value="New York, USA" required />
+            </div>
+          </div>
+
+          <div class="search-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 21s-6-5.35-6-10a6 6 0 1 1 12 0c0 4.65-6 10-6 10z"/>
+              <circle cx="12" cy="11" r="2"/>
+            </svg>
+            <div>
+              <label for="to">To</label>
+              <input id="to" type="text" value="Anywhere" required />
+            </div>
+          </div>
+
+          <div class="search-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            <div>
+              <label for="dates">Dates</label>
+              <input id="dates" type="text" value="May 20 - May 27" required />
+            </div>
+          </div>
+
+          <div class="search-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="8" r="4"/>
+              <path d="M5 20c0-3.5 3.1-5.5 7-5.5s7 2 7 5.5"/>
+            </svg>
+            <div>
+              <label for="travelers">Travelers</label>
+              <input id="travelers" type="text" value="2 Travelers" required />
+            </div>
+          </div>
+
+          <button class="search-btn" type="submit">
+            Search Flights
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M2 12l20-9-7 18-4-7-9-2z"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <!-- TRUST STRIP -->
+      <div class="paper-sheet folded-corners trust-strip">
+        <div class="trust-item">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="16" fill="#2575FC"/>
+            <ellipse cx="20" cy="20" rx="8" ry="16" stroke="#fff" stroke-width="1.8"/>
+            <line x1="4" y1="20" x2="36" y2="20" stroke="#fff" stroke-width="1.8"/>
+          </svg>
+          <div>
+            <h3>Worldwide Destinations</h3>
+            <p>1000+ amazing places</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+            <path d="M20 4l4.9 10.1L36 15.7l-8 7.8 1.9 11L20 29.3 10.1 34.5 12 23.5l-8-7.8 11.1-1.6L20 4z" fill="#3B89FF"/>
+          </svg>
+          <div>
+            <h3>Best Price Guarantee</h3>
+            <p>We offer the best prices</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+            <path d="M20 34s-13-8.3-13-17.5A7.5 7.5 0 0 1 20 11.4a7.5 7.5 0 0 1 13 5.1C33 25.7 20 34 20 34z" fill="#2A7BFF"/>
+          </svg>
+          <div>
+            <h3>Secure Booking</h3>
+            <p>Your data is safe with us</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+            <path d="M10 22a10 10 0 0 1 20 0v6a4 4 0 0 1-4 4h-3" stroke="#1D70FF" stroke-width="3" stroke-linecap="round"/>
+            <rect x="7" y="19" width="6" height="10" rx="3" fill="#3B89FF"/>
+            <rect x="27" y="19" width="6" height="10" rx="3" fill="#3B89FF"/>
+          </svg>
+          <div>
+            <h3>24/7 Support</h3>
+            <p>We're here to help</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPULAR TRAVEL PACKAGES -->
+  <section id="packages">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Popular Travel Packages</h2>
+        <button class="view-all" type="button" onclick="notify('Showing all 48 travel packages')">
+          View All Packages
+          <span>›</span>
+        </button>
+      </div>
+
+      <div class="packages-grid">
+        <article class="package-card">
+          <div class="package-img-wrap">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80" alt="Santorini, Greece" />
+          </div>
+          <div class="package-body">
+            <h3>Santorini, Greece</h3>
+            <div class="package-meta">
+              <span>🕒 5 Days</span>
+              <span>🌙 4 Nights</span>
+            </div>
+            <p class="package-desc">Experience the magic of white-washed buildings and endless blue views.</p>
+            <div class="package-footer">
+              <div>
+                <span class="price-label">From</span>
+                <span class="price-val">$899 <small>/person</small></span>
+              </div>
+              <button class="arrow-btn" type="button" aria-label="Book Santorini" onclick="notify('Santorini, Greece package selected')">→</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-img-wrap">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Maldives" />
+          </div>
+          <div class="package-body">
+            <h3>Maldives</h3>
+            <div class="package-meta">
+              <span>🕒 6 Days</span>
+              <span>🌙 5 Nights</span>
+            </div>
+            <p class="package-desc">Relax in paradise with luxury overwater villas and crystal-clear waters.</p>
+            <div class="package-footer">
+              <div>
+                <span class="price-label">From</span>
+                <span class="price-val">$1299 <small>/person</small></span>
+              </div>
+              <button class="arrow-btn" type="button" aria-label="Book Maldives" onclick="notify('Maldives package selected')">→</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-img-wrap">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Paris, France" />
+          </div>
+          <div class="package-body">
+            <h3>Paris, France</h3>
+            <div class="package-meta">
+              <span>🕒 4 Days</span>
+              <span>🌙 3 Nights</span>
+            </div>
+            <p class="package-desc">Discover the city of love, iconic landmarks and world-class cuisine.</p>
+            <div class="package-footer">
+              <div>
+                <span class="price-label">From</span>
+                <span class="price-val">$699 <small>/person</small></span>
+              </div>
+              <button class="arrow-btn" type="button" aria-label="Book Paris" onclick="notify('Paris, France package selected')">→</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-img-wrap">
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80" alt="Tokyo, Japan" />
+          </div>
+          <div class="package-body">
+            <h3>Tokyo, Japan</h3>
+            <div class="package-meta">
+              <span>🕒 7 Days</span>
+              <span>🌙 6 Nights</span>
+            </div>
+            <p class="package-desc">Experience the perfect blend of tradition and futuristic innovation.</p>
+            <div class="package-footer">
+              <div>
+                <span class="price-label">From</span>
+                <span class="price-val">$1099 <small>/person</small></span>
+              </div>
+              <button class="arrow-btn" type="button" aria-label="Book Tokyo" onclick="notify('Tokyo, Japan package selected')">→</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works">
+    <div class="container">
+      <div class="paper-sheet folded-corners how-sheet">
+        <h2 class="how-heading">How It Works</h2>
+        <div class="steps-grid">
+          <div class="step-item">
+            <div class="step-icon">
+              <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+                <circle cx="28" cy="28" r="16" stroke="#2575FC" stroke-width="7"/>
+                <line x1="40" y1="40" x2="54" y2="54" stroke="#1565F2" stroke-width="8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="step-badge"><span class="step-num">01</span> Search</div>
+            <p>Search your dream destination and choose your dates.</p>
+          </div>
+
+          <div class="step-item">
+            <div class="step-icon">
+              <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+                <path d="M10 30L54 12L38 52L29 36L10 30Z" fill="#3989FF"/>
+                <path d="M54 12L29 36L38 52L54 12Z" fill="#1565F2"/>
+              </svg>
+            </div>
+            <div class="step-badge"><span class="step-num">02</span> Select</div>
+            <p>Choose from our best packages and options.</p>
+          </div>
+
+          <div class="step-item">
+            <div class="step-icon">
+              <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+                <rect x="10" y="18" width="44" height="32" rx="6" fill="#2575FC"/>
+                <rect x="36" y="28" width="18" height="12" rx="4" fill="#93C5FD"/>
+              </svg>
+            </div>
+            <div class="step-badge"><span class="step-num">03</span> Book</div>
+            <p>Secure your booking with easy and safe payment.</p>
+          </div>
+
+          <div class="step-item">
+            <div class="step-icon">
+              <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+                <rect x="10" y="20" width="44" height="28" rx="6" fill="#2575FC"/>
+                <rect x="22" y="14" width="20" height="8" rx="3" fill="#1565F2"/>
+                <circle cx="32" cy="34" r="8" fill="#E0F2FE"/>
+                <circle cx="32" cy="34" r="4" fill="#1565F2"/>
+              </svg>
+            </div>
+            <div class="step-badge"><span class="step-num">04</span> Enjoy</div>
+            <p>Pack your bags and enjoy your unforgettable journey!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING PLANS -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Pricing Plans</h2>
+        <span class="pricing-note">All prices are per person</span>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="plan-top">✈ BASIC</div>
+          <div class="plan-price">$499</div>
+          <ul class="plan-features">
+            <li>Economy Flights</li>
+            <li>3 Star Hotel</li>
+            <li>Breakfast Included</li>
+            <li>24/7 Support</li>
+          </ul>
+          <button class="plan-btn outline" type="button" onclick="notify('Basic Plan ($499) selected')">Choose Plan</button>
+        </div>
+
+        <div class="price-card featured">
+          <span class="popular-tag">MOST POPULAR</span>
+          <div class="plan-top">✈ STANDARD</div>
+          <div class="plan-price">$799</div>
+          <ul class="plan-features">
+            <li>Economy Flights</li>
+            <li>4 Star Hotel</li>
+            <li>Breakfast Included</li>
+            <li>Airport Transfers</li>
+            <li>24/7 Support</li>
+          </ul>
+          <button class="plan-btn solid" type="button" onclick="notify('Standard Plan ($799) selected')">Choose Plan</button>
+        </div>
+
+        <div class="price-card">
+          <div class="plan-top">✈ PREMIUM</div>
+          <div class="plan-price">$1299</div>
+          <ul class="plan-features">
+            <li>Business Flights</li>
+            <li>5 Star Hotel</li>
+            <li>All Meals Included</li>
+            <li>Airport Transfers</li>
+            <li>24/7 Support</li>
+            <li>Travel Insurance</li>
+          </ul>
+          <button class="plan-btn outline" type="button" onclick="notify('Premium Plan ($1299) selected')">Choose Plan</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER FOOTER -->
+  <footer class="newsletter" id="contact">
+    <div class="container newsletter-inner">
+      <div>
+        <h2>Let's keep in touch!</h2>
+        <p>Subscribe to get special deals and travel inspiration.</p>
+      </div>
+
+      <form class="newsletter-form" onsubmit="handleSubscribe(event)">
+        <input type="email" placeholder="Enter your email" required />
+        <button type="submit">
+          Subscribe
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M2 12l20-9-7 18-4-7-9-2z"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("open");
+    }
+
+    function notify(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2800);
+    }
+
+    function handleSearch(e) {
+      e.preventDefault();
+      const from = document.getElementById("from").value;
+      const to = document.getElementById("to").value;
+      const dates = document.getElementById("dates").value;
+      const travelers = document.getElementById("travelers").value;
+      notify(`Searching flights: ${from} → ${to} (${dates}, ${travelers})`);
+    }
+
+    function handleSubscribe(e) {
+      e.preventDefault();
+      const input = e.target.querySelector("input");
+      notify(`Subscribed ${input.value} to travel deals!`);
+      input.value = "";
+    }
+  </script>
+</body>
+</html>
